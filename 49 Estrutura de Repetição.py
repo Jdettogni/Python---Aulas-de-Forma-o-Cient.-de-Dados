@@ -27,3 +27,5 @@ print("xxxxxxxxxxxxx")
 count = 2
 print(count)
 
+count = 8
+print(count)
