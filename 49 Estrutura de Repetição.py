@@ -23,3 +23,7 @@ for n in range (1, 11):
         break
     print(n)
 print("xxxxxxxxxxxxx")
+
+count = 2
+print(count)
+
