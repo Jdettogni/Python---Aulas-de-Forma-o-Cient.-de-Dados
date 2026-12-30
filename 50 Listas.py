@@ -62,3 +62,26 @@ nums.extend([50, 60])  # [10, 20, 30, 50, 60]
 print(nums)
 nums.extend([50,70])
 print(nums)
+
+print("OUTROS EXERCÍCIOS")
+
+letras = ["a", "b", "c", "d", "e", "f"]
+
+print(letras[1:4])    # ['b', 'c', 'd']
+print(letras[:3])     # ['a', 'b', 'c'] (do início até 3)
+print(letras[2:])     # ['c', 'd', 'e', 'f'] (de 2 até o fim)
+print(letras[::2])    # ['a', 'c', 'e'] (pulando de 2 em 2)
+
+print(letras[::-1])   # ['f', 'e', 'd', 'c', 'b', 'a'] (invertida)
+print(letras[::-2]) 
+
+valores = [10, 20, 30, 40, 50]
+print(sum(valores))                          # 150
+print(sum(valores[1:4]))                     # 90 (20 + 30 + 40)
+print(sum(valores[1:3]))  
+print(sum(x for x in valores if x >= 30))# 120
+print(sum(y for y in valores if y <= 50))    
+print("xxxxxxxxxxxxxxxx")
+print(sum(y for y in valores if y >= ((valores.index(20))*10)))
+print(sum(y for y in valores if y <= ((valores[2])*10)))   
+print(valores.index(30))
